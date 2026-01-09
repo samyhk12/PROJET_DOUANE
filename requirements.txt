@@ -1,0 +1,11 @@
+streamlit
+pandas
+PyPDF2
+pypdf
+reportlab
+snowflake-connector-python
+Pillow
+transformers
+torch
+deep-translator
+google-genai
